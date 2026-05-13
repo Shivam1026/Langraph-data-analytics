@@ -1,5 +1,5 @@
 ## 📊 LangGraph Multi-Agent Data Analytics AI
-An intelligent data analytics platform using LangGraph, FastAPI, and Streamlit to analyze, describe, and visualize CSV/Excel datasets using GPT-4o-mini. 
+## An intelligent data analytics platform using LangGraph, FastAPI, and Streamlit to analyze, describe, and visualize CSV/Excel datasets using GPT-4o-mini. 
 ------------------------------
 ## 🚀 Features
 
